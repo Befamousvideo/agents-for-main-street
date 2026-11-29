@@ -30,6 +30,8 @@ const {
 } = require("../app/tools/ca-court-holidays/holidays.js");
 const site = require("../content/site.json");
 const courtHolidays = require("../content/ca-court-holidays.json");
+const tax = require("../content/taxonomy.json");
+const llms = require("../app/llms-lib.js");
 
 const args = new Set(process.argv.slice(2));
 const lintOnly = args.has("--lint");
@@ -297,6 +299,95 @@ function unitCourtHolidays() {
   else ok("2027 CCP 135 exclusions noted in dataset");
 }
 
+function unitLlms() {
+  if (llms.TEXT_PLAIN !== "text/plain; charset=utf-8") fail("llms content-type");
+  else ok("llms content-type is text/plain; charset=utf-8");
+  if (llms.SIZE_LIMIT !== 2 * 1024 * 1024) fail("llms size limit");
+  else ok("llms-full size cap is 2 MB");
+
+  if (llms.isIndexable({ path: "/x", draft: true })) fail("draft pages must not be indexable");
+  else ok("draft pages are excluded");
+  if (llms.isIndexable({ path: "/x", noindex: true }) || llms.isIndexable({ path: "/x", robots: "noindex" }) || llms.isIndexable({ path: "/x", robots: { index: false } })) fail("noindex pages must not be indexable");
+  else ok("noindex pages are excluded");
+  if (!llms.isIndexable({ path: "/x", title: "ok" })) fail("ordinary pages should be indexable");
+  else ok("ordinary pages are indexable");
+
+  const pages = llms.catalog();
+  const paths = pages.map(p => p.path);
+  const unique = new Set(paths);
+  if (unique.size !== paths.length) fail("llms catalog has duplicate paths");
+  else ok(`llms catalog has ${paths.length} unique pages`);
+  if (!unique.has("/")) fail("llms catalog missing homepage");
+  else ok("llms catalog includes homepage");
+  if (unique.has("/advertise/thanks")) fail("llms catalog includes noindex thanks page");
+  else ok("llms catalog excludes /advertise/thanks");
+
+  for (const p of [...site.pages, ...site.static]) {
+    if (llms.isIndexable(p) && !unique.has(p.path)) { fail("llms catalog missing " + p.path); return; }
+    if (!llms.isIndexable(p) && unique.has(p.path)) { fail("llms catalog includes excluded " + p.path); return; }
+  }
+  ok("llms catalog matches indexable site.pages and site.static");
+
+  const groupSlugs = new Set(llms.taxGroups().map(g => g.path));
+  for (const g of tax.groups) {
+    const path = `/industries/${g.slug}`;
+    const hasRecipes = g.industries.some(i => site.pages.some(p => llms.isIndexable(p) && p.group === "recipes" && p.path.startsWith(`/industries/${i.slug}/`)));
+    if (hasRecipes && !unique.has(path)) { fail("llms catalog missing group " + path); return; }
+    if (hasRecipes && !groupSlugs.has(path)) { fail("taxGroups missing " + path); return; }
+  }
+  ok("llms catalog includes taxonomy group hubs");
+
+  const index = llms.llmsTxt();
+  const full = llms.llmsFullTxt();
+  if (!index.startsWith("# " + site.name)) fail("llms.txt missing H1");
+  else ok("llms.txt has H1");
+  if (!index.includes(`> ${site.description}`)) fail("llms.txt missing summary blockquote");
+  else ok("llms.txt has summary blockquote");
+  if (!index.includes(`https://${site.domain}/llms-full.txt`)) fail("llms.txt does not link llms-full.txt");
+  else ok("llms.txt links to /llms-full.txt");
+  if (!index.includes("## Key pages") || !index.includes("## Tips") || !index.includes("## Industry groups") || !index.includes("## About")) fail("llms.txt missing sections");
+  else ok("llms.txt has Key pages, Tips, Industry groups, About");
+
+  if (!full.startsWith("# " + site.name)) fail("llms-full.txt missing H1");
+  else ok("llms-full.txt has H1");
+  if (!full.includes(`> ${site.description}`)) fail("llms-full.txt missing summary blockquote");
+  else ok("llms-full.txt has summary blockquote");
+  if (!full.includes(`https://${site.domain}/llms.txt`)) fail("llms-full.txt missing llms.txt link");
+  else ok("llms-full.txt links back to /llms.txt");
+
+  const recipe = site.pages.find(p => p.path === "/industries/hvac/missed-call-text-back");
+  if (!recipe) { fail("hvac recipe missing for llms-full check"); return; }
+  if (!full.includes(recipe.title) || !full.includes(`https://${site.domain}${recipe.path}`)) fail("llms-full missing recipe title/url");
+  else ok("llms-full includes recipe title and URL");
+  if (!full.includes(recipe.steps[0])) fail("llms-full missing recipe body text");
+  else ok("llms-full includes recipe body text");
+  if (!full.includes(site.home.h1) || !full.includes(site.home.faq[0].q)) fail("llms-full missing homepage body");
+  else ok("llms-full includes homepage body");
+
+  for (const p of pages) {
+    const url = p.path === "/" ? `https://${site.domain}/` : `https://${site.domain}${p.path}`;
+    if (!full.includes("\n" + url + "\n")) { fail("llms-full missing URL for " + p.path); return; }
+  }
+  ok("llms-full lists every catalog URL");
+
+  const bytes = Buffer.byteLength(full, "utf8");
+  if (bytes > llms.SIZE_LIMIT) fail(`llms-full is ${bytes} bytes, over 2 MB`);
+  else ok(`llms-full is ${bytes} bytes (under 2 MB)`);
+  if (full.includes("would exceed ~2 MB")) {
+    if (!full.includes("core pages (home, about, industry hubs, and recipes)")) fail("truncated llms-full missing note");
+    else ok("llms-full notes summary fallback");
+  } else ok("llms-full keeps full text for all pages");
+
+  const llmsRoute = readFileSync(join(root, "app/llms.txt/route.js"), "utf8");
+  const fullRoute = readFileSync(join(root, "app/llms-full.txt/route.js"), "utf8");
+  if (!llmsRoute.includes("llms.llmsTxt()") || !llmsRoute.includes("llms.TEXT_PLAIN")) fail("llms.txt route not wired to llms-lib");
+  else ok("llms.txt route uses llms-lib");
+  if (!fullRoute.includes("llms.llmsFullTxt()") || !fullRoute.includes("llms.TEXT_PLAIN")) fail("llms-full.txt route not wired to llms-lib");
+  else ok("llms-full.txt route uses llms-lib");
+  if (!fullRoute.includes('export const dynamic = "force-static"')) fail("llms-full.txt is not static");
+  else ok("llms-full.txt is generated at build time");
+}
+
 function scanBuiltPii() {
   const dir = join(root, ".next");
   if (!existsSync(dir)) { ok("built PII scan skipped (no .next yet)"); return; }
@@ -335,6 +426,7 @@ if (lintOnly || typecheckOnly) {
   unitAffiliate();
   contentChecks();
   unitCourtHolidays();
+  unitLlms();
   syntaxCheck();
   const files = walk(root).filter(p => !p.includes("node_modules") && !p.includes(".next"));
   for (const f of files) {
@@ -346,6 +438,22 @@ if (lintOnly || typecheckOnly) {
     }
   }
   scanBuiltPii();
+  const builtFull = join(root, ".next/server/app/llms-full.txt.body");
+  const builtMeta = join(root, ".next/server/app/llms-full.txt.meta");
+  if (!existsSync(builtFull)) ok("built llms-full skipped (no .next yet)");
+  else {
+    const bytes = statSync(builtFull).size;
+    const text = readFileSync(builtFull, "utf8");
+    if (bytes > llms.SIZE_LIMIT) fail("built llms-full over 2 MB: " + bytes);
+    else ok(`built llms-full is ${bytes} bytes`);
+    if (!text.startsWith("# " + site.name) || !text.includes(`https://${site.domain}/industries/hvac/missed-call-text-back`)) fail("built llms-full missing expected content");
+    else ok("built llms-full has site H1 and a recipe URL");
+    if (existsSync(builtMeta)) {
+      const meta = JSON.parse(readFileSync(builtMeta, "utf8"));
+      if (meta.headers?.["content-type"] !== llms.TEXT_PLAIN) fail("built llms-full content-type " + meta.headers?.["content-type"]);
+      else ok("built llms-full content-type is text/plain; charset=utf-8");
+    } else fail("built llms-full missing .meta");
+  }
 }
 
 if (failed) {

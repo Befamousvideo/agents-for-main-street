@@ -3,7 +3,7 @@
   "domain": "agentsformainstreet.com",
   "tagline": "AI automation recipes for local businesses",
   "color": "#1f6f50",
-  "updated": "November 13, 2026",
+  "updated": "November 17, 2026",
   "description": "A daily-updated library of practical AI agent and automation recipes for small businesses, sorted by industry, each with a one-click 'build it for me' option from StorenTech AI.",
   "nav": [
     {
@@ -171,6 +171,13 @@
             "Let customers book holiday appointments themselves with a free Google Calendar booking page",
             "Recover failed membership and subscription card payments automatically"
           ]
+        },
+        {
+          "h": "Related tips",
+          "ul": [
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
+          ]
         }
       ],
       "faq": [
@@ -185,7 +192,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=rebooking-nudge"
       },
-      "updated": "2026-11-11"
+      "updated": "2026-11-17"
     },
     {
       "path": "/industries/clinics/appointment-prep-faq",
@@ -363,6 +370,12 @@
           "p": [
             "Use a vendor with appropriate confidentiality terms. The summary is for triage only, not advice, and bar rules on client communication apply."
           ]
+        },
+        {
+          "h": "Related recipes",
+          "ul": [
+            "Send clients a plain-English case status update every two weeks (AI drafts, a lawyer approves)"
+          ]
         }
       ],
       "faq": [
@@ -377,7 +390,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=intake-form-summarizer"
       },
-      "updated": "2026-10-14"
+      "updated": "2026-11-15"
     },
     {
       "path": "/industries/restaurants/inventory-variance-alert",
@@ -517,7 +530,8 @@
             "Answer the one question every first-time visitor asks at the top of your homepage",
             "Reply to every Google review with a short, personal answer—and take complaints offline",
             "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself",
-            "Ask ChatGPT and Google about your best sellers before Black Friday—then fix any wrong price at the source"
+            "Ask ChatGPT and Google about your best sellers before Black Friday—then fix any wrong price at the source",
+            "Sell things people like to touch? Put a close-up texture photo and an in-use photo first in your product gallery"
           ]
         }
       ],
@@ -533,7 +547,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=product-descriptions-alt-text"
       },
-      "updated": "2026-11-13"
+      "updated": "2026-11-16"
     },
     {
       "path": "/industries/accounting/missing-documents-chaser",
@@ -625,7 +639,9 @@
             "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”",
             "Say plainly who you serve and how you price—AI answers fill the gaps with guesses",
             "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask",
-            "Find the long questions people Google before they find you—and answer them before the holiday rush"
+            "Find the long questions people Google before they find you—and answer them before the holiday rush",
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
           ]
         }
       ],
@@ -635,7 +651,7 @@
           "a": "A set number of weeks after each appointment, send a friendly AI-written note with a direct booking link."
         }
       ],
-      "updated": "2026-11-12",
+      "updated": "2026-11-17",
       "seoTitle": "AI automations for salons: no-code recipes and local tips"
     },
     {
@@ -828,6 +844,13 @@
             "Get every voicemail transcribed and emailed to whoever calls back",
             "Recover failed membership and subscription card payments automatically"
           ]
+        },
+        {
+          "h": "Tips for service businesses",
+          "ul": [
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
+          ]
         }
       ],
       "faq": [
@@ -836,7 +859,7 @@
           "a": "An AI receptionist that answers approved FAQs and books on Google Calendar, with a human handoff for anything outside the sheet."
         }
       ],
-      "updated": "2026-11-11"
+      "updated": "2026-11-17"
     },
     {
       "path": "/industries/retail",
@@ -890,7 +913,9 @@
             "Draft a December “year in review” email now—your shop’s own highlights are enough",
             "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask",
             "Find the long questions people Google before they find you—and answer them before the holiday rush",
-            "Ask ChatGPT and Google about your best sellers before Black Friday—then fix any wrong price at the source"
+            "Ask ChatGPT and Google about your best sellers before Black Friday—then fix any wrong price at the source",
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page",
+            "Sell things people like to touch? Put a close-up texture photo and an in-use photo first in your product gallery"
           ]
         }
       ],
@@ -900,7 +925,7 @@
           "a": "Batch-write product descriptions and alt text for new SKUs, then add a low-stock reorder alert once your inventory sheet is reliable."
         }
       ],
-      "updated": "2026-11-13",
+      "updated": "2026-11-16",
       "seoTitle": "AI automations for retail shops: holiday-ready no-code recipes"
     },
     {
@@ -1208,7 +1233,10 @@
             "Say plainly who you serve and how you price—AI answers fill the gaps with guesses",
             "Draft a December “year in review” email now—your shop’s own highlights are enough",
             "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask",
-            "Find the long questions people Google before they find you—and answer them before the holiday rush"
+            "Find the long questions people Google before they find you—and answer them before the holiday rush",
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page",
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
           ]
         }
       ],
@@ -1218,7 +1246,7 @@
           "a": "Start with “Draft replies to new Google reviews for approval”. It's a small, low-risk workflow you can review before it touches customers."
         }
       ],
-      "updated": "2026-11-12",
+      "updated": "2026-11-17",
       "seoTitle": "AI automations for local businesses: no-code recipes"
     },
     {
@@ -1738,7 +1766,8 @@
             "Plan your Small Business Saturday offer now (Saturday, Nov 28)",
             "Plan Cyber Week 2026 for phones and early deals (Nov 26 to 30)",
             "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”",
-            "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask"
+            "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
           ]
         }
       ],
@@ -1762,7 +1791,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=holiday-hours-everywhere"
       },
-      "updated": "2026-11-11"
+      "updated": "2026-11-17"
     },
     {
       "path": "/industries/service-businesses/how-did-you-hear-tracking",
@@ -1857,7 +1886,7 @@
           "a": "From AI and marketing newsletters and official vendor documentation. We verify every claim at the primary source on the day we publish and rewrite it in our own words."
         }
       ],
-      "updated": "2026-11-13"
+      "updated": "2026-11-17"
     },
     {
       "path": "/tips/holiday-email-setup-check",
@@ -2096,7 +2125,8 @@
         {
           "h": "Related tips",
           "ul": [
-            "Say plainly who you serve and how you price—AI answers fill the gaps with guesses"
+            "Say plainly who you serve and how you price—AI answers fill the gaps with guesses",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
           ]
         }
       ],
@@ -2120,7 +2150,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=google-automated-calls"
       },
-      "updated": "2026-11-10"
+      "updated": "2026-11-17"
     },
     {
       "path": "/tips/offer-in-real-text",
@@ -2452,7 +2482,8 @@
             "Answer the one question every first-time visitor asks at the top of your homepage",
             "Reply to every Google review with a short, personal answer—and take complaints offline",
             "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself",
-            "Draft a December “year in review” email now—your shop’s own highlights are enough"
+            "Draft a December “year in review” email now—your shop’s own highlights are enough",
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page"
           ]
         },
         {
@@ -2481,7 +2512,7 @@
         "button": "Get it installed in 7 days",
         "href": "/build-it-for-me?recipe=tip-small-business-saturday-plan"
       },
-      "updated": "2026-11-10"
+      "updated": "2026-11-14"
     },
     {
       "path": "/industries/hvac/freeze-warning-customer-alerts",
@@ -2898,7 +2929,8 @@
           "h": "Related tips",
           "ul": [
             "Sell experience gifts and restaurant gift cards early this holiday season",
-            "Answer the one question every first-time visitor asks at the top of your homepage"
+            "Answer the one question every first-time visitor asks at the top of your homepage",
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button"
           ]
         }
       ],
@@ -2922,7 +2954,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=egift-card-delivery"
       },
-      "updated": "2026-11-11"
+      "updated": "2026-11-15"
     },
     {
       "path": "/tips/php-security-update-oct-2026",
@@ -3309,7 +3341,8 @@
             "Holiday texts only to people who opted in: your name, Reply STOP, and 8 AM–9 PM their time",
             "Answer the one question every first-time visitor asks at the top of your homepage",
             "Reply to every Google review with a short, personal answer—and take complaints offline",
-            "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself"
+            "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself",
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page"
           ]
         }
       ],
@@ -3339,7 +3372,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=holiday-ship-by-dates"
       },
-      "updated": "2026-11-12"
+      "updated": "2026-11-14"
     },
     {
       "path": "/industries/local-business/domain-ssl-expiry-alerts",
@@ -3496,7 +3529,8 @@
             "TikTok's new \"Must Eat\" restaurant guide: check your restaurant's TikTok place page",
             "Put your Google review QR code on the counter and receipts during the holiday rush",
             "Reply to every Google review with a short, personal answer—and take complaints offline",
-            "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”"
+            "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”",
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page"
           ]
         },
         {
@@ -3530,7 +3564,7 @@
         "button": "Get it installed in 7 days",
         "href": "/build-it-for-me?recipe=tip-no-review-incentives-holiday-promos"
       },
-      "updated": "2026-11-11"
+      "updated": "2026-11-14"
     },
     {
       "path": "/industries/local-business/seasonal-hire-paperwork",
@@ -4746,6 +4780,13 @@
             "Set holiday hours everywhere and answer \"Are you open?\" automatically",
             "Recover failed membership and subscription card payments automatically"
           ]
+        },
+        {
+          "h": "Related tips",
+          "ul": [
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
+          ]
         }
       ],
       "faq": [
@@ -4774,7 +4815,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=google-calendar-booking-page"
       },
-      "updated": "2026-11-11"
+      "updated": "2026-11-17"
     },
     {
       "path": "/tips/google-review-qr-code-counter-card",
@@ -5116,7 +5157,8 @@
             "Answer the one question every first-time visitor asks at the top of your homepage",
             "Reply to every Google review with a short, personal answer—and take complaints offline",
             "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself",
-            "Find the long questions people Google before they find you—and answer them before the holiday rush"
+            "Find the long questions people Google before they find you—and answer them before the holiday rush",
+            "Sell things people like to touch? Put a close-up texture photo and an in-use photo first in your product gallery"
           ]
         }
       ],
@@ -5146,7 +5188,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=pre-purchase-faq-from-support"
       },
-      "updated": "2026-11-12"
+      "updated": "2026-11-16"
     },
     {
       "path": "/tips/answer-buyer-questions-before-black-friday",
@@ -5199,7 +5241,9 @@
             "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself",
             "Say plainly who you serve and how you price—AI answers fill the gaps with guesses",
             "Find the long questions people Google before they find you—and answer them before the holiday rush",
-            "Ask ChatGPT and Google about your best sellers before Black Friday—then fix any wrong price at the source"
+            "Ask ChatGPT and Google about your best sellers before Black Friday—then fix any wrong price at the source",
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button",
+            "Sell things people like to touch? Put a close-up texture photo and an in-use photo first in your product gallery"
           ]
         },
         {
@@ -5234,7 +5278,7 @@
         "button": "Get it installed in 7 days",
         "href": "/build-it-for-me?recipe=tip-answer-buyer-questions-before-bf"
       },
-      "updated": "2026-11-13"
+      "updated": "2026-11-16"
     },
     {
       "path": "/industries/retail/black-friday-automatic-discount",
@@ -5390,7 +5434,9 @@
             "Reply to every Google review with a short, personal answer—and take complaints offline",
             "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself",
             "Say plainly who you serve and how you price—AI answers fill the gaps with guesses",
-            "Find the long questions people Google before they find you—and answer them before the holiday rush"
+            "Find the long questions people Google before they find you—and answer them before the holiday rush",
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page",
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button"
           ]
         },
         {
@@ -5425,7 +5471,7 @@
         "button": "Get it installed in 7 days",
         "href": "/build-it-for-me?recipe=tip-answer-one-homepage-question"
       },
-      "updated": "2026-11-12"
+      "updated": "2026-11-15"
     },
     {
       "path": "/industries/retail/feature-benefit-product-gallery",
@@ -5493,7 +5539,8 @@
             "For higher-ticket holiday buys, answer research questions before Black Friday ads",
             "Use Thanksgiving week to thank your best customers with early access",
             "Plan Cyber Week 2026 for phones and early deals (Nov 26 to 30)",
-            "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself"
+            "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself",
+            "Sell things people like to touch? Put a close-up texture photo and an in-use photo first in your product gallery"
           ]
         }
       ],
@@ -5523,7 +5570,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=feature-benefit-product-gallery"
       },
-      "updated": "2026-11-11"
+      "updated": "2026-11-16"
     },
     {
       "path": "/tips/reply-every-google-review",
@@ -5572,7 +5619,8 @@
             "Got a wave of 1-star reviews and a demand for money? Don't pay, report it to Google",
             "Answer the one question every first-time visitor asks at the top of your homepage",
             "For higher-ticket holiday buys, answer research questions before Black Friday ads",
-            "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”"
+            "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”",
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page"
           ]
         },
         {
@@ -5607,7 +5655,7 @@
         "button": "Get it installed in 7 days",
         "href": "/build-it-for-me?recipe=tip-reply-every-google-review"
       },
-      "updated": "2026-11-10"
+      "updated": "2026-11-14"
     },
     {
       "path": "/industries/local-business/gmail-spam-rate-watch",
@@ -5881,7 +5929,8 @@
             "Plan Cyber Week 2026 for phones and early deals (Nov 26 to 30)",
             "Plan your Small Business Saturday offer now (Saturday, Nov 28)",
             "Sell experience gifts and restaurant gift cards early this holiday season",
-            "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”"
+            "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”",
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page"
           ]
         }
       ],
@@ -5911,7 +5960,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=holiday-return-policy-before-ads"
       },
-      "updated": "2026-11-11"
+      "updated": "2026-11-14"
     },
     {
       "path": "/tips/claim-keep-yelp-current",
@@ -5965,7 +6014,8 @@
             "TikTok's new \"Must Eat\" restaurant guide: check your restaurant's TikTok place page",
             "Sell experience gifts and restaurant gift cards early this holiday season",
             "Say plainly who you serve and how you price—AI answers fill the gaps with guesses",
-            "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask"
+            "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
           ]
         },
         {
@@ -5999,7 +6049,7 @@
         "button": "Get it installed in 7 days",
         "href": "/build-it-for-me?recipe=tip-claim-keep-yelp-current"
       },
-      "updated": "2026-11-11"
+      "updated": "2026-11-17"
     },
     {
       "path": "/tips/say-who-you-serve-ai-answers",
@@ -6050,7 +6100,8 @@
             "For higher-ticket holiday buys, answer research questions before Black Friday ads",
             "Get your products into Google's free listings before holiday shoppers start searching",
             "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask",
-            "Find the long questions people Google before they find you—and answer them before the holiday rush"
+            "Find the long questions people Google before they find you—and answer them before the holiday rush",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
           ]
         },
         {
@@ -6083,7 +6134,7 @@
         "button": "Get it installed in 7 days",
         "href": "/build-it-for-me?recipe=tip-say-who-you-serve-ai-answers"
       },
-      "updated": "2026-11-12"
+      "updated": "2026-11-17"
     },
     {
       "path": "/industries/retail/back-in-stock-alerts",
@@ -6495,7 +6546,8 @@
             "Say plainly who you serve and how you price—AI answers fill the gaps with guesses",
             "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”",
             "Before Black Friday ads go live, have AI check your landing pages—then test checkout yourself",
-            "Ask ChatGPT and Google about your best sellers before Black Friday—then fix any wrong price at the source"
+            "Ask ChatGPT and Google about your best sellers before Black Friday—then fix any wrong price at the source",
+            "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show"
           ]
         },
         {
@@ -6532,7 +6584,7 @@
         "button": "Get it installed in 7 days",
         "href": "/build-it-for-me?recipe=tip-claim-your-business-in-chatgpt"
       },
-      "updated": "2026-11-13"
+      "updated": "2026-11-17"
     },
     {
       "path": "/industries/service-businesses/failed-payment-recovery",
@@ -6596,6 +6648,12 @@
             "Get an alert when card testers hit your online checkout",
             "Sell and deliver e-gift cards automatically this holiday season"
           ]
+        },
+        {
+          "h": "Related tips",
+          "ul": [
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button"
+          ]
         }
       ],
       "faq": [
@@ -6624,7 +6682,7 @@
         "button": "Get this built for me",
         "href": "/build-it-for-me?recipe=failed-payment-recovery"
       },
-      "updated": "2026-11-11"
+      "updated": "2026-11-15"
     },
     {
       "path": "/tips/search-console-long-questions",
@@ -6856,7 +6914,8 @@
             "For higher-ticket holiday buys, answer research questions before Black Friday ads",
             "Get your products into Google's free listings before holiday shoppers start searching",
             "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask",
-            "Find the long questions people Google before they find you—and answer them before the holiday rush"
+            "Find the long questions people Google before they find you—and answer them before the holiday rush",
+            "Sell things people like to touch? Put a close-up texture photo and an in-use photo first in your product gallery"
           ]
         },
         {
@@ -6892,7 +6951,460 @@
         "button": "Get it installed in 7 days",
         "href": "/build-it-for-me?recipe=tip-check-ai-shopping-answers"
       },
-      "updated": "2026-11-13"
+      "updated": "2026-11-16"
+    },
+    {
+      "path": "/tips/trust-bar-before-black-friday",
+      "group": "tips",
+      "label": "Tip · Any local business",
+      "title": "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page",
+      "seoTitle": "Add a trust bar before Black Friday: answer shopper worries",
+      "summary": "Most people who leave your website without buying had a worry you could have answered: is this shop real, will it arrive in time, can I return it, do I have to pay everything today. Before Black Friday, ask a handful of recent shoppers and browsers what almost stopped them, then answer the top two or three in one thin strip across the top of every page (often called a benefits bar or trust bar). Use only things you can prove: your real review rating and where it comes from, a shipping cutoff you can actually meet, your return window, local pickup, or a deposit option.",
+      "blocks": [
+        {
+          "h": "What you get",
+          "p": [
+            "First-time holiday visitors see the answer to their biggest doubt before they scroll or leave, on every page they land on, including product and ad landing pages. You also learn, in your customers’ own words, what is holding sales back, which helps your ads, emails and product pages too."
+          ]
+        },
+        {
+          "h": "How to do it (about 45 minutes)",
+          "ul": [
+            "Ask 5–10 people one open question: “What almost stopped you from buying (or booking) from us?” Ask recent customers at the counter or in a follow-up you already send, and add the same question as an optional one-line poll on your site.",
+            "Read through your inbox, chat and social messages from the last few weeks for the questions people ask right before they buy.",
+            "Group the answers. Common holiday worries: trust (“never heard of you”), timing (“will it arrive by the 24th?”), returns, total cost and payment timing.",
+            "Write one short, true answer for each of the top 2–3 worries, using customers’ own words where you can: “4.8 stars from 312 Google reviews,” “Order by Dec 15 for delivery by Christmas,” “Free returns until Jan 15,” “Pick up in store today.” Use your real numbers and dates.",
+            "Put them in a thin bar above your menu on every page. Most website builders have an announcement-bar setting; on mobile, show one message at a time.",
+            "Link each item to the page that backs it up: your Google reviews, your shipping page or your return policy.",
+            "Put a reminder on your calendar to update the bar as dates pass: change the shipping message the day your cutoff passes, and refresh the review count every couple of weeks."
+          ]
+        },
+        {
+          "h": "Where this comes from",
+          "p": [
+            "Conversion Rate Experts, a website-testing agency, published a case study in which they asked a travel company’s visitors who didn’t sign up about their biggest fear. The two top answers were that the business might be a scam and that people couldn’t pay the full amount at once. The fix was a bar above the menu with a verifiable review rating, how many customers book each year, and the low reservation fee. In that one case study the company reported 16% more signups. That is a single company’s test, not a promise for your site; the useful part is the method: ask, then answer the real worry where everyone sees it."
+          ]
+        },
+        {
+          "h": "Caution",
+          "p": [
+            "Only put claims in the bar that are true today and that you can back up. If you state a shipping time, the FTC’s Mail, Internet, or Telephone Order Merchandise Rule says you must have a reasonable basis to expect you can ship within that time, and if you can’t, you must offer the customer a choice to accept the delay or cancel for a prompt refund. Show your real, current review rating and say where it comes from; the FTC’s rule on consumer reviews and testimonials bans fake or misleading reviews and testimonials. Don’t add pop-ups or a cluttered bar: one short line per worry is enough."
+          ]
+        },
+        {
+          "h": "Sources",
+          "p": [
+            "Conversion Rate Experts: Win Report — How trust signals turned suspicion into 16% more signups (Party Hard Travel benefits bar) — https://conversion-rate-experts.com/party-hard-travel-benefits-bar-win-report/",
+            "eCFR: 16 CFR 435.2 — Mail, Internet, or telephone order sales (FTC rule on shipping times) — https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-435/section-435.2",
+            "eCFR: 16 CFR Part 465 — Rule on the Use of Consumer Reviews and Testimonials — https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-465",
+            "Last checked at the source: November 14, 2026. Backlog item TB-006 (found via newsletter, August 22, 2025; adapted for the Black Friday season)."
+          ]
+        },
+        {
+          "h": "Related tips",
+          "ul": [
+            "Answer the one question every first-time visitor asks at the top of your homepage",
+            "Plan your Small Business Saturday offer now (Saturday, Nov 28)",
+            "Keep reviews out of your holiday giveaways and discounts",
+            "Reply to every Google review with a short, personal answer—and take complaints offline",
+            "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button",
+            "Sell things people like to touch? Put a close-up texture photo and an in-use photo first in your product gallery"
+          ]
+        },
+        {
+          "h": "Related recipes",
+          "ul": [
+            "Publish your return-and-exchange policy before Black Friday ads go live",
+            "Show holiday ship-by dates on your site and order emails automatically"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What should go in the bar if I don’t have many reviews yet?",
+          "a": "Use other true answers to the worries you heard: years in business, a local address with pickup, your return window, or a real shipping cutoff. Don’t borrow ratings from another site or round up."
+        },
+        {
+          "q": "Should the bar say the same thing all season?",
+          "a": "No. Change it as the season moves: shipping cutoffs before mid-December, pickup and gift cards after the last shipping date, and returns or exchanges in January."
+        },
+        {
+          "q": "Do I need a developer for this?",
+          "a": "Often not. Many website builders and store themes have an announcement-bar or banner setting; check yours, then look at the result on your phone before Black Friday."
+        }
+      ],
+      "image": {
+        "src": "/images/tip-trust-bar-before-black-friday.webp",
+        "alt": "A gift shop owner at a wooden counter editing her store’s website on a laptop that shows a thin colored strip across the top of the page, small handwritten customer note cards beside her, shelves of candles, mugs and wrapped gift boxes and warm string lights behind, no brand logos",
+        "w": 1280,
+        "h": 720
+      },
+      "cta": {
+        "title": "Want this installed on your own tools in 7 days?",
+        "text": "StorenTech AI sets up a one-question “What almost stopped you?” poll on your site and in your follow-up messages, sorts the answers into worries each week, and drafts trust-bar wording from your real reviews, shipping dates and return policy for you to approve—installed on your own tools within 7 days. You approve every change.",
+        "button": "Get it installed in 7 days",
+        "href": "/build-it-for-me?recipe=tip-trust-bar-before-black-friday"
+      },
+      "updated": "2026-11-16"
+    },
+    {
+      "path": "/tips/change-or-cancel-line-by-buy-button",
+      "group": "tips",
+      "label": "Tip · Salons, studios & services",
+      "title": "Selling gift memberships, class packs or holiday bookings? Put one plain sentence about changes right under the button",
+      "seoTitle": "Add a change-or-cancel line under your buy button this holiday",
+      "summary": "Holiday buyers of memberships, class packs, gift sessions and appointments often stall at the last click because they’re afraid of locking themselves into the wrong option or the wrong date. If your policy really does let people change, move or cancel, say so in one short sentence directly under the buy or book button, for example “You can move your date or cancel up to 24 hours before.” It takes minutes, and it answers the question at the exact moment the customer is deciding.",
+      "blocks": [
+        {
+          "h": "What you get",
+          "p": [
+            "Fewer people backing out at checkout because of a “what if I can’t make it?” worry, and fewer calls and messages asking the same question. Gift buyers in particular feel safer choosing a bigger package when they know the person receiving it can still pick or change the date."
+          ]
+        },
+        {
+          "h": "How to do it (about 30 minutes)",
+          "ul": [
+            "List the things you sell where people hesitate: memberships, class packs, gift sessions, deposits for appointments or events.",
+            "Write down what your policy actually allows today: can they change the date, switch the plan, cancel, and by when? Ask your front desk which version of the question they hear most.",
+            "Turn it into one short sentence in plain words, ideally under 12: “Change your date or cancel up to 24 hours before.” “Switch or cancel your plan any time.” “The recipient picks any date through March 31.”",
+            "Put it directly under the buy or book button on the product page, the booking page and, if your platform allows, the checkout page. Most booking and store tools let you add a short note or description near the button.",
+            "Use the same sentence in the confirmation email or receipt, so the promise and the record match.",
+            "Make sure your written policy page says the same thing, and that staff and your booking system will actually honor it.",
+            "Check it on your phone: the line should be visible without scrolling past the button."
+          ]
+        },
+        {
+          "h": "Where this comes from",
+          "p": [
+            "Conversion Rate Experts, a website-testing agency, published a case study about a subscription software company that added nine words under its checkout heading: “You can change or cancel your plan any time.” During that test the company saw 14% more subscriptions and 30% more revenue. That is one company’s test, not a promise for your business. The useful lesson is simple: if people worry about being locked in and you don’t lock them in, tell them right where they decide."
+          ]
+        },
+        {
+          "h": "Caution",
+          "p": [
+            "Only write what is true and easy for the customer to do. If canceling actually means calling during business hours or paying a fee, say that instead; a friendly line that doesn’t match your real policy will cost you more in disputes and reviews than it gains. Keep the wording identical on your site, receipts and policy page. If you sell auto-renewing memberships, renewal and cancellation disclosures may be regulated where you do business, so check those rules before changing your checkout wording."
+          ]
+        },
+        {
+          "h": "Sources",
+          "p": [
+            "Conversion Rate Experts: Win Report — How nine words increased conversions by 14% (Custody X Change) — https://conversion-rate-experts.com/custody-x-change-nine-words-win-report/",
+            "Last checked at the source: November 15, 2026. Backlog item TB-007 (found via newsletter; adapted for holiday memberships, class packs and bookings)."
+          ]
+        },
+        {
+          "h": "Related tips",
+          "ul": [
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page",
+            "For higher-ticket holiday buys, answer research questions before Black Friday ads",
+            "Answer the one question every first-time visitor asks at the top of your homepage"
+          ]
+        },
+        {
+          "h": "Related recipes",
+          "ul": [
+            "Let customers book holiday appointments themselves with a free Google Calendar booking page",
+            "Recover failed membership and subscription card payments automatically",
+            "Sell and deliver e-gift cards automatically this holiday season",
+            "Send a personalized rebooking nudge to salon clients"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What if my policy is strict, like no refunds?",
+          "a": "Say what you do allow, such as “Reschedule once, free, up to 48 hours before.” A clear, honest limit still removes uncertainty. Don’t hint at flexibility you don’t offer."
+        },
+        {
+          "q": "Where exactly should the sentence go?",
+          "a": "Right under the button people click to pay or book, in normal-size text. Fine print at the bottom of the page or only on a policy page doesn’t help at the moment of decision."
+        },
+        {
+          "q": "Does this work for gift cards and gift sessions?",
+          "a": "Yes, if it’s true. Tell the buyer what the recipient can do, for example pick their own date or swap the service, and by when."
+        }
+      ],
+      "image": {
+        "src": "/images/tip-change-or-cancel-line-by-buy-button.webp",
+        "alt": "A yoga studio owner at a wooden front desk holding a tablet that shows a simple checkout page with one large button and a short line of text beneath it, rolled mats and plants on shelves behind, a kraft gift envelope with a red ribbon on the counter, holiday garland, no brand logos",
+        "w": 1280,
+        "h": 720
+      },
+      "cta": {
+        "title": "Want this installed on your own tools in 7 days?",
+        "text": "StorenTech AI reviews your booking and checkout pages, drafts a one-line change-or-cancel sentence from your actual policy, and adds it under each buy and book button and in your confirmation emails, then sets up a short weekly summary of the reschedule and cancellation questions customers still ask—installed on your own tools within 7 days. You approve every change.",
+        "button": "Get it installed in 7 days",
+        "href": "/build-it-for-me?recipe=tip-change-or-cancel-line-by-buy-button"
+      },
+      "updated": "2026-11-15"
+    },
+    {
+      "path": "/industries/law-firms/client-status-updates",
+      "group": "recipes",
+      "label": "Law firms",
+      "title": "Send clients a plain-English case status update every two weeks (AI drafts, a lawyer approves)",
+      "seoTitle": "Law firm client status updates: AI drafts, lawyer approves",
+      "summary": "When clients don’t hear anything, they call the front desk to ask “any news?”, and those calls eat staff and attorney time. ABA Model Rule 1.4 says a lawyer shall keep the client reasonably informed about the status of the matter and promptly comply with reasonable requests for information. This recipe pulls the latest activity on each open matter every other week, has an AI draft a short plain-English update, and drops each draft into the responsible lawyer’s review queue. A lawyer edits and approves every message before it goes out; nothing is sent automatically.",
+      "steps": [
+        "Pick one source of truth for matter activity: your practice-management system’s notes and calendar, or a simple Google Sheet with matter, client, last action, next step, next key date, responsible lawyer and date of last client update.",
+        "Every other Monday, have Zapier, Make or n8n list open matters where the last client update is more than 14 days old.",
+        "For each one, send only the needed fields (last action, next step, next date, anything needed from the client) to an AI tool your firm has approved, with instructions: 4–6 plain sentences, no legal advice, no predictions about outcome, nothing that isn’t in the notes.",
+        "Save each result as a draft email in the responsible lawyer’s mailbox (or a review list), never as a sent message.",
+        "The lawyer reads, edits and sends. The automation writes the sent date back to the tracker so the matter drops off the list for two weeks.",
+        "If nothing happened, the draft says so and gives the next expected step and date; “no news yet, here’s what’s next” still answers the client’s question.",
+        "Route client replies to the responsible person; anything that calls for advice goes to the lawyer, not to a template."
+      ],
+      "blocks": [
+        {
+          "h": "What you need",
+          "p": [
+            "Tools: your practice-management system or a matter tracker sheet, an AI tool your firm has vetted for confidentiality, Zapier/Make/n8n, and your firm email. Costs: see each vendor’s current pricing page."
+          ]
+        },
+        {
+          "h": "What's confirmed (American Bar Association)",
+          "ul": [
+            "ABA Model Rule 1.4(a)(3)–(4): a lawyer shall keep the client reasonably informed about the status of the matter and promptly comply with reasonable requests for information. Rule 1.4(b): explain a matter to the extent reasonably necessary for the client to make informed decisions.",
+            "ABA Formal Opinion 512 (July 29, 2024), the ABA’s first ethics guidance on generative AI, points lawyers to the rules on competence (1.1), confidentiality (1.6), communication (1.4) and fees (1.5).",
+            "Per the ABA’s summary of Opinion 512, a lawyer may bill for time spent entering information into an AI tool and reviewing the draft for accuracy, but in most circumstances cannot charge a client for learning how to use the tool.",
+            "Your state’s rules of professional conduct and state bar ethics opinions govern your practice; the ABA Model Rules and opinions are guidance that many states follow."
+          ]
+        },
+        {
+          "h": "What to watch",
+          "ul": [
+            "Confidentiality first: before any client information goes into an AI tool, check the vendor’s data terms (training on your data, retention, who can access it) and your state bar’s guidance on generative AI.",
+            "Send only the fields the draft needs. Keep sensitive facts, Social Security numbers and medical records out of the prompt.",
+            "Every message is reviewed and sent by a lawyer. The AI writes a first draft; it doesn’t decide what the client is told.",
+            "No outcome predictions, settlement numbers or legal advice in templates.",
+            "This is a workflow idea, not legal or ethics advice. Confirm the setup against your jurisdiction’s rules."
+          ]
+        },
+        {
+          "h": "Sources",
+          "p": [
+            "American Bar Association: Model Rule 1.4 — Communications — https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_4_communications/",
+            "American Bar Association: ABA issues first ethics guidance on a lawyer’s use of AI tools (Formal Opinion 512, July 29, 2024) — https://www.americanbar.org/news/abanews/aba-news-archives/2024/07/aba-issues-first-ethics-guidance-ai-tools/",
+            "Checked at the source on November 15, 2026."
+          ]
+        },
+        {
+          "h": "Related recipes",
+          "ul": [
+            "Summarize long legal intake forms for faster triage",
+            "Turn call and meeting transcripts into summaries and action items",
+            "Get every voicemail transcribed and emailed to whoever calls back"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Does this replace calling clients?",
+          "a": "No. It covers the routine “where are we?” update. Important developments, decisions and bad news still deserve a call from the lawyer."
+        },
+        {
+          "q": "Can it send updates automatically?",
+          "a": "We don’t set it up that way. Drafts wait for a lawyer to review, edit and send each one."
+        },
+        {
+          "q": "Do I need to code?",
+          "a": "No. These recipes use no-code tools like Zapier, Make or n8n. If you’d rather not set it up yourself, StorenTech AI can build it for you."
+        }
+      ],
+      "image": {
+        "src": "/images/law-firm-client-status-updates.webp",
+        "alt": "An attorney seated at her desk in a small law office reviewing a printed draft with a colleague who points to a line, an open laptop, desk lamp and case folders, shelves of law books behind, window light, no brand logos",
+        "w": 1280,
+        "h": 720
+      },
+      "cta": {
+        "title": "Want this built for you?",
+        "text": "StorenTech AI can set up this automation for your firm, with every draft waiting for a lawyer’s approval.",
+        "button": "Get this built for me",
+        "href": "/build-it-for-me?recipe=client-status-updates"
+      },
+      "updated": "2026-11-15"
+    },
+    {
+      "path": "/tips/show-texture-in-product-photos",
+      "group": "tips",
+      "label": "Tip · Retail shops & makers",
+      "title": "Sell things people like to touch? Put a close-up texture photo and an in-use photo first in your product gallery",
+      "seoTitle": "Show texture and in-use product photos before Black Friday",
+      "summary": "In a store, people pick things up: they feel the knit of a scarf, the glaze on a mug, the lather of a soap. Online they can’t, and a flat photo on a white background answers none of those questions. Before Black Friday traffic arrives, reshoot your best sellers with two extra photos: a close-up lit from the side so the surface texture shows, and a shot of the product doing its job (soap lathering, candle burning, sweater worn, paint on a real wall). Put those two near the front of the product gallery, not at the end.",
+      "blocks": [
+        {
+          "h": "What you get",
+          "p": [
+            "Shoppers can judge quality, feel and size before they buy, so the product page answers more of the questions they would otherwise ask by message, or answer by leaving. Photos that match what arrives in the box also help set the right expectations, which matters when holiday gifts are on the line."
+          ]
+        },
+        {
+          "h": "How to do it (about an hour for your top 5 products)",
+          "ul": [
+            "Pick your 5 best holiday sellers where touch or behavior matters: textiles, ceramics, wood, leather, candles, soaps and scrubs, food, paint, paper goods.",
+            "Texture shot: put the product near a window or one lamp so the light comes from the side, low and at an angle. Side light makes grain, weave, glaze and brush marks visible; light from straight ahead flattens them. Get close with your phone and tap to focus on the surface.",
+            "In-use shot: show what the product does or how it looks being used. A bath product dissolving or foaming in water, a scrub smeared on a plate so you can see the consistency, a candle lit, a throw on a couch, a mug in a hand, a tile or paint on a real surface.",
+            "If it melts, fizzes, foams, pours, crumbles or changes color, photograph it in the middle of doing that.",
+            "In your store settings, move the texture photo and the in-use photo up to the second and third slots of the gallery, right after your main photo. Consider using the in-use photo as the thumbnail on your collection or category pages too.",
+            "Write plain alt text for each new photo that says what it shows, for example “Close-up of the speckled matte glaze on the 12 oz mug.” It helps shoppers using screen readers, and AI tools and search engines can read it too.",
+            "Check the product page on your phone: the new photos should be one swipe away."
+          ]
+        },
+        {
+          "h": "Where this comes from",
+          "p": [
+            "Practical Ecommerce, a trade publication for online sellers, published a short piece on November 13, 2026 showing how a few online brands use photos to stand in for touch: a paint brand shows its colors as paint on a real wall, roller marks and all; a tile maker uses tight shots that catch light unevenly, glossy in some spots and matte in others; and a cosmetics brand shows bath products dissolving in water and scrubs smeared out so shoppers can see the consistency. Its advice: use light to show a product’s physical texture and put those photos first in the gallery, and show the product transforming if it melts, dissolves, fizzes, foams, changes color or crumbles. The article shares examples, not test results, so treat this as a sensible practice rather than a guaranteed sales lift."
+          ]
+        },
+        {
+          "h": "Caution",
+          "p": [
+            "Photos must show the real product as customers will receive it. Don’t use filters, heavy editing or AI-generated images that make a texture, color or size look better than it is; that leads to returns, complaints and bad reviews. If color varies from batch to batch, or between screens, say so in the description. Only photograph customers or staff using the product with their permission."
+          ]
+        },
+        {
+          "h": "Sources",
+          "p": [
+            "Practical Ecommerce: Show Online What Shoppers Can’t Touch (Lihi Lothan, November 13, 2026) — https://www.practicalecommerce.com/show-online-what-shoppers-cant-touch",
+            "Last checked at the source: November 16, 2026. Backlog item TB-094 (found in TLDR Marketing, November 16, 2026)."
+          ]
+        },
+        {
+          "h": "Related tips",
+          "ul": [
+            "For higher-ticket holiday buys, answer research questions before Black Friday ads",
+            "Before Black Friday, ask what almost stopped shoppers—then answer it in a thin bar at the top of every page",
+            "Ask ChatGPT and Google about your best sellers before Black Friday—then fix any wrong price at the source"
+          ]
+        },
+        {
+          "h": "Related recipes",
+          "ul": [
+            "Put a feature-benefit card in your product gallery before Black Friday",
+            "Batch-write product descriptions and image alt text",
+            "Turn repeated support questions into a pre-purchase FAQ page before Black Friday"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need a photographer or special gear?",
+          "a": "No. A recent phone, a window or a single desk lamp placed to one side, and a plain background are enough for texture and in-use shots. Take several and keep the one where the surface detail is clearest."
+        },
+        {
+          "q": "How many photos should a product have?",
+          "a": "There is no magic number. Make sure the first three answer the main questions: what it is, what the surface or material is like up close, and what it looks like in use."
+        },
+        {
+          "q": "Can I use AI to make the in-use photo?",
+          "a": "For product pages, use real photos of the real product. AI-generated or heavily edited images can misrepresent what customers get. AI is fine for helping you write alt text and descriptions, which you then check."
+        }
+      ],
+      "image": {
+        "src": "/images/tip-show-texture-in-product-photos.webp",
+        "alt": "A small pottery and home-goods shop owner at a wooden work table checking photos on her phone, a desk lamp lighting a white foam board backdrop, a speckled ceramic mug, a bar of handmade soap and a folded knit cloth in front of her, shelves of plain unbranded pottery behind, no brand logos",
+        "w": 1280,
+        "h": 720
+      },
+      "cta": {
+        "title": "Want this installed on your own tools in 7 days?",
+        "text": "StorenTech AI reviews the product galleries for your top holiday sellers, gives you a simple shot list for texture and in-use photos, reorders each gallery once your photos are in, and drafts alt text for every new image for you to approve—installed on your own store within 7 days. You approve every change.",
+        "button": "Get it installed in 7 days",
+        "href": "/build-it-for-me?recipe=tip-show-texture-in-product-photos"
+      },
+      "updated": "2026-11-16"
+    },
+    {
+      "path": "/tips/ask-maps-appointment-booking",
+      "group": "tips",
+      "label": "Tip · Salons, pet care, auto & home repair",
+      "title": "Salon, groomer, auto or repair shop? Google Maps’ AI can now look up open appointments—make sure yours show",
+      "seoTitle": "Ask Maps now finds appointments: get your booking ready",
+      "summary": "On November 16, 2026, Google said Ask Maps, the Gemini-powered assistant inside Google Maps, can now find beauty, pet care, auto repair and home repair appointments online and call local businesses for the person asking, then show open time slots across nearby businesses side by side. It is launching first in the U.S. on Android and iOS, right as holiday prep starts. If you take appointments, spend half an hour this week making sure Google has your real booking link, your real holiday hours and someone ready to answer its calls.",
+      "blocks": [
+        {
+          "h": "What you get",
+          "p": [
+            "When someone nearby asks Maps for “a 4 p.m. nail appointment near me” or a quick oil change before a holiday drive, the businesses whose open times Google can see are the ones that can make the shortlist. Getting your booking setup right gives you a fair shot at those last-minute holiday bookings without paying for ads, and it stops Maps from showing slots you don’t actually have."
+          ]
+        },
+        {
+          "h": "How to do it (about 30 minutes)",
+          "ul": [
+            "Look yourself up the way a customer would: open Google Maps on your phone, search your business name, and check your category, services, phone number and hours. Fix anything wrong in your Google Business Profile.",
+            "Add your holiday hours now (Thanksgiving, the day after, and December closures) as special hours, so Maps doesn’t guess. Our holiday hours recipe walks through it.",
+            "Connect your booking. In your Business Profile, open Bookings. If your booking software is one of Google’s booking partners, select Get started and choose it; Google says partner bookings show on your profile within a week, and your provider might charge for bookings made through Google. If your tool isn’t a partner, add your own booking link instead.",
+            "Make your online calendar match reality before the rush: block staff days off and holiday closures, and set realistic service lengths and buffer time. An assistant can only show customers what your calendar says is open.",
+            "Brief whoever answers the phone. Google’s assistant may call to book or ask about availability for a customer. Decide what prices and times staff can confirm on the spot. Your Business Profile settings let you turn these calls on or off (see our automated-calls recipe), and Google says these calls never ask for payment or passwords.",
+            "In a week, check again: search for your service and town in Maps, open your profile and tap your booking button to make sure it lands on the right page."
+          ]
+        },
+        {
+          "h": "Where this comes from",
+          "p": [
+            "Google announced the Ask Maps holiday features on its official blog on November 16, 2026. It says that with new agentic capabilities, people can choose to have Ask Maps find beauty, pet care, auto and home repair appointments online and call local businesses for them, and that Ask Maps will show open slots across nearby businesses so it is easy to decide what to book. Google says finding appointments is launching first in the U.S., with more regions coming later. Google’s Business Profile Help explains how to connect a booking provider or add your own booking link. We found this item in the Superhuman AI newsletter on November 17, 2026 and checked it at Google’s own pages the same day."
+          ]
+        },
+        {
+          "h": "Caution",
+          "p": [
+            "Google hasn’t said how Ask Maps decides which businesses to show, so treat this as making sure you can be found, not as a guaranteed spot. The feature is new and rolling out gradually, so you may not see it on your own phone yet. Don’t change your business category or invent services to show up in more searches; list only what you really offer, and only open slots you can honor. Check your booking provider’s fees for Google bookings before you switch it on."
+          ]
+        },
+        {
+          "h": "Sources",
+          "p": [
+            "Google blog: New Ask Maps features to help with holiday travel and prep (Maz Khorasani, Product Director, Google Maps, November 16, 2026) — https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+            "Google Business Profile Help: Set up bookings through a provider — https://support.google.com/business/answer/7475773?hl=en",
+            "Last checked at the source: November 17, 2026. Backlog item TB-095 (found in Superhuman AI, November 17, 2026)."
+          ]
+        },
+        {
+          "h": "Related tips",
+          "ul": [
+            "ChatGPT now lets you claim your business profile—check what it says about you before holiday shoppers ask",
+            "Claim your Yelp page and keep hours, photos and review replies current—AI tools use it for “best near me”",
+            "Say plainly who you serve and how you price—AI answers fill the gaps with guesses"
+          ]
+        },
+        {
+          "h": "Related recipes",
+          "ul": [
+            "Get ready for Google's automated calls asking your prices and booking times",
+            "Let customers book holiday appointments themselves with a free Google Calendar booking page",
+            "Set holiday hours everywhere and answer \"Are you open?\" automatically",
+            "Send a personalized rebooking nudge to salon clients"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "Do I need special software for Ask Maps to find my appointments?",
+          "a": "Google hasn’t published a separate sign-up for Ask Maps. The practical step is to keep your Google Business Profile complete and connect your booking tool (or a booking link) in the profile’s Bookings section, then keep that calendar accurate."
+        },
+        {
+          "q": "Should I turn off Google’s automated calls?",
+          "a": "It depends on whether someone can answer and quote you accurately. If your phone is covered and you can confirm times and starting prices, leaving them on keeps you in the comparison. If calls usually go to voicemail, fix that first or turn the setting off."
+        },
+        {
+          "q": "Is this only for salons?",
+          "a": "Google named four kinds of appointments: beauty, pet care, auto repair and home repair. Other businesses still benefit from accurate hours and booking links, since Ask Maps also checks whether places are open."
+        }
+      ],
+      "image": {
+        "src": "/images/tip-ask-maps-appointment-booking.webp",
+        "alt": "A neighborhood hair salon owner at the front reception desk checking open appointment times on a tablet, a phone on the white counter, empty styling chairs and mirrors in the background, a small seasonal garland, no brand logos",
+        "w": 1280,
+        "h": 720
+      },
+      "cta": {
+        "title": "Want this installed on your own tools in 7 days?",
+        "text": "StorenTech AI checks your Google Business Profile, connects your booking tool or booking link, adds your holiday hours and closures to both your profile and your calendar, and gives whoever answers your phone a one-page script for Google’s automated booking calls—installed on your own tools within 7 days. You approve every change.",
+        "button": "Get it installed in 7 days",
+        "href": "/build-it-for-me?recipe=tip-ask-maps-appointment-booking"
+      },
+      "updated": "2026-11-17"
     }
   ],
   "static": [
@@ -6943,7 +7455,7 @@
       "path": "/privacy",
       "title": "Privacy policy",
       "summary": "Agents for Main Street is a StorenTech company. This policy describes the personal information we collect on this website and how we use it.",
-      "effectiveDate": "November 13, 2026",
+      "effectiveDate": "December 3, 2026",
       "tldr": false,
       "cta": false,
       "blocks": [
@@ -7016,6 +7528,7 @@
           "h": "Cookies, analytics, Do Not Track, and other tracking",
           "p": [
             "We use Vercel Analytics and Vercel Speed Insights to understand how the site is used and how it performs. These scripts are served from this site.",
+            "When you check a date on the California court holiday checker, we also send a Vercel Analytics event named tool_result. It records two things: the tool that was used (ca-court-holidays) and a closed value of 1 if the date is closed or likely closed, 0 if it is not a court holiday, or na if it is not covered by the published lists. It does not send the date you entered, the county, or any personal information. We use it to understand how the tool is used.",
             "If you allow analytics cookies, we also load Google Analytics 4 to understand how the site is used. Google Analytics then sets cookies such as _ga and _ga_<ID> and sends Google information about your visit, such as the pages you view and your browser and device. A banner asks for that choice and stores it in your browser's local storage under afms-analytics-consent; that choice is not stored in a cookie. Google Analytics is not loaded unless you allow it. To learn how Google uses this information, see [How Google uses information from sites or apps that use our services](https://www.google.com/policies/privacy/partners/).",
             "Advertising-related signals (ad_storage, ad_user_data and ad_personalization) stay denied, even after you allow analytics, and we do not turn on Google Analytics advertising features.",
             "To change your choice later, use Cookie settings in the footer. If you switch to Decline, Google Analytics stops loading on later page views; cookies Google already set stay until you clear them in your browser.",
